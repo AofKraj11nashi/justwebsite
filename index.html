@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GOSH Charity Night Sky Landing Page">
+    <title>GOSH Charity Night Sky</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        /* Video embedded */
+        .media video, .media audio {
+            width: 80%;
+            max-width: 600px;
+            margin: 20px auto;
+            display: block;
+        }
+        
+        /* Button transition effect */
+        .btn {
+            transition: background 0.3s ease-in-out;
+        }
+        
+        .btn:hover {
+            background: #ffcc33;
+        }
+        
+        
+        form {
+            display: flex;
+            flex-direction: column;
+            width: 50%;
+            margin: 20px auto;
+        }
+        
+        input, textarea {
+            margin-bottom: 10px;
+            padding: 10px;
+            border: 1px solid #fffbfb;
+            border-radius: 5px;
+        }
+        
+        
+        #home {
+            background: url('Nightsky.avif') no-repeat center center/cover;
+            padding: 100px 20px;
+            text-align: center;
+            color: rgb(255, 255, 255);
+        }
+        </style>
+
+</head>
+<body>
+    <header>
+        <nav>
+            <img src="images/logo.png" alt="GOSH Charity Night Sky Logo">
+            <ul>
+                <li><a href="#home"><b>Home</b></a></li>
+                <li><a href="#about"><b>About</b></a></li>
+                <li><a class="active" href="#donate"><b>The Constellation</b></a></li>
+                <li><a href="#contact"><b>Contact</b></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Support the GOSH Charity Night Sky</h1>
+        <p>Help us light up the night for children in need.</p>
+        <a href="#donate" class="btn">Donate Now</a>
+    </section>
+
+    <section id="media1" class="media1">
+        <h2>Watch Our Story</h2>
+        <video controls>
+            <source src="media/story.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <h2>Listen to Our Supporters</h2>
+        <audio controls>
+            <source src="media/audio.mp3" type="audio/mp3">
+            Your browser does not support the audio element.
+        </audio>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>GOSH Charity Night Sky is dedicated to bringing hope to children in need.</p>
+        <ul>
+            <li>Supporting children's healthcare</li>
+            <li>Funding life-saving treatments</li>
+            <li>Providing resources for families</li>
+        </ul>
+        <ol>
+            <li>Make a donation</li>
+            <li>Join our fundraising events</li>
+            <li>Become a volunteer</li>
+        </ol>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <form action="#" method="POST">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <p>How did you hear about us?</p>
+            <input type="radio" id="social" name="source" value="social">
+            <label for="social">Social Media</label>
+            <input type="radio" id="friend" name="source" value="friend">
+            <label for="friend">Friend</label>
+            <input type="radio" id="other" name="source" value="other">
+            <label for="other">Other</label>
+
+            <input type="submit" value="Submit">
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 GOSH Charity. All rights reserved.</p>
+    </footer>
+</body>
+</html>
